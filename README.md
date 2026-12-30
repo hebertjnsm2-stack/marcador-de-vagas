@@ -1,4 +1,4 @@
-# Marcador de Vagas PCDF
+# Marcador de Vagas SVG
 
 Programa para Windows que procura e marca vagas de serviço voluntário no Portal Servidor, pelas regras que você escolher.
 
